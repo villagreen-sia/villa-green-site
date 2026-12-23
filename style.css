@@ -1,0 +1,31 @@
+:root{--bg:#120d0f;--panel:#1d1517;--line:#3a2b2d;--text:#f3e8d4;--muted:#b9a58a;--gold:#e2aa3c;--blue:#2e52a8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#2e1e1d,var(--bg));color:var(--text);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--gold)}
+header,main,footer{width:100%;max-width:880px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:20px;letter-spacing:.3px;color:var(--text);text-decoration:none}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--gold)}
+.lang button{background:transparent;border:1px solid var(--line);color:var(--muted);padding:4px 10px;border-radius:8px;cursor:pointer;font:inherit;font-size:14px}
+.lang button.on{background:var(--gold);color:#241a10;border-color:var(--gold)}
+main{flex:1;padding-bottom:40px}
+h1{font-size:38px;line-height:1.15;margin:28px 0 12px}
+h2{font-size:24px;margin:34px 0 10px;color:var(--gold)}
+h3{font-size:18px;margin:22px 0 6px}
+p,li{color:#e6d9c3}
+.lead{font-size:20px;color:var(--muted)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:18px 0}
+.glass{display:flex;gap:6px;margin:8px 0 0}
+.glass i{width:26px;height:26px;border-radius:6px;border:3px solid #1b181e;display:block}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 18px}
+dt{color:var(--muted)}
+dd{margin:0}
+footer{padding-top:22px;padding-bottom:30px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:var(--muted)}
+.upd{color:var(--muted);font-size:15px}
+body[data-lang="en"] [lang="ru"],body[data-lang="ru"] [lang="en"]{display:none!important}
+@media(max-width:560px){h1{font-size:30px}dl{grid-template-columns:1fr}dt{margin-top:8px}}
