@@ -6,7 +6,7 @@ a{color:var(--green-dark)}
 header,main,footer{width:100%;max-width:880px;margin:0 auto;padding:0 20px}
 header{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;gap:12px;flex-wrap:wrap}
 .brand{font-weight:800;font-size:22px;letter-spacing:.2px;color:var(--text);text-decoration:none}
-.brand span{color:var(--green)}
+.brand img{height:56px;width:auto;display:block}
 nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 nav a{text-decoration:none;color:var(--muted);font-size:15px}
 nav a:hover{color:var(--green-dark)}
